@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stefan Mirmov | QA Engineer &amp; Bass Guitar Player</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230c0c0e'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23dc2626' font-family='sans-serif' font-size='34' font-weight='700'>SM</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <a href="index.html" class="brand-name">Stefan Mirmov</a>
+                <span class="brand-role">QA Engineer &amp; Bass guitar player</span>
+            </div>
+            <nav class="site-nav">
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="contact.html" class="nav-link-accent" target="_blank" rel="noopener noreferrer">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Block 1: About Me / Hero -->
+        <section id="about" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-image-wrap">
+                    <img src="hero.jpg" alt="Stefan Mirmov" class="hero-photo">
+                </div>
+                <div class="hero-content">
+                    <h1>About me</h1>
+                    <p>
+                        Hello everyone, I'm Stefan Mirmov — based in Haifa, originally from Russia, and very much
+                        into keeping things loud. Heavy music isn't just music to me; it's the kind
+                        of force that messes with your life and rewires it for good, just like it
+                        did mine years ago. I have played in numerous bands of different extreme styles, participated in numerous
+                        gigs and tours, and recorded a bunch of bass tracks for different projects.
+                    </p>
+                    <p>
+                        Nowadays most of my off-clock energy goes into fingerstyle bass, filthy low-end tones,
+                        and avoiding anything overly polite or sterile. Standing aside from bass skills I also always checking concert booking
+                        agencies to have a clear plan what another metal fest will be visited next. I'd rather have character and
+                        friction than another sanitized corporate bio. Oh, and by the way, as a QA
+                        engineer, I'm just as ruthless with bugs as heavy music is with ears that
+                        aren't ready for it. So bugs, beware, you are being hunted.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Block 2: Gallery Carousel -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2>Gallery</h2>
+                <p class="section-subtitle">Click any image to expand. Use the arrows or scroll to browse.</p>
+
+                <div class="carousel-wrapper">
+                    <button class="carousel-btn prev" id="prevBtn" aria-label="Previous slide">&#10094;</button>
+                    <div class="carousel-track" id="carouselTrack">
+                        <div class="gallery-item">
+                            <img src="images/guitar1.jpg" alt="Stefan Mirmov on stage with bass guitar in blue smoke" class="gallery-img">
+                            <p class="gallery-caption">Blue smoke, 5-string bass, zero restraint</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/guitar2.jpg" alt="Stefan Mirmov playing bass at a club gig" class="gallery-img">
+                            <p class="gallery-caption">Club gig — low-end in the trenches</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/guitar3.jpg" alt="Stefan Mirmov performing under red stage lights" class="gallery-img">
+                            <p class="gallery-caption">Red lights and hair in the face</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/guitar5.jpg" alt="Black and white live photo of Stefan Mirmov with bass" class="gallery-img">
+                            <p class="gallery-caption">Monochrome live shot — locked to the kick</p>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="images/guitar6.jpg" alt="Close-up live shot of Stefan Mirmov playing bass" class="gallery-img">
+                            <p class="gallery-caption">Right hand work — loud and unforgiving</p>
+                        </div>
+                    </div>
+                    <button class="carousel-btn next" id="nextBtn" aria-label="Next slide">&#10095;</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <img src="" alt="Expanded view" class="lightbox-img" id="lightboxImg">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Stefan Mirmov.</p>
+            <a href="contact.html" target="_blank" rel="noopener noreferrer">Get in touch &rarr;</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
